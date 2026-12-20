@@ -26,7 +26,7 @@ global.elixir = ['14153907884','393501989497','393804625661','xxxxxxxxxx','xxxxx
 
 let ownerData = [
   ['393804625661', 'knor2', true],
-  ['14153907884', 'knor, true],
+  ['14153907884', 'knor', true],
   ['393501989497', 'endy', true],   
   ['393513766377', 'roby6767', true],
   ['393505723612', 'deniii', true],     
